@@ -6,11 +6,11 @@ models and saves the result. Newest notes go first. Then it copies the new
 predictions to ml.map_notes (the map viewer) and removes closed notes there.
 
 It is made for the ~1,500 new notes a day (~3-8 notes/s on CPU). To classify
-all open notes with a new model, use Colab (notebooks/infer_colab.ipynb) and
+all open notes with a new model, use Colab (osm-notes-ml/training/infer_colab.ipynb) and
 scripts/infer_load.sh first, then point MODEL_DIR to the new model: CPU would
 take more than a day for ~450k notes.
 
-Models (from notebooks/export_onnx_colab.ipynb) live in MODEL_DIR:
+Models (from osm-notes-ml/training/export_onnx_colab.ipynb) live in MODEL_DIR:
   MODEL_DIR/category/{model.onnx, tokenizer.json, labels.json}
   MODEL_DIR/theme/{model.onnx, tokenizer.json, labels.json}
 

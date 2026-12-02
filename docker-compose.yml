@@ -113,7 +113,7 @@ services:
       - ./sql:/sql:ro
 
   # Classifies new open notes on CPU every INTERVAL seconds (ONNX int8 models,
-  # from notebooks/export_onnx_colab.ipynb) and keeps ml.map_notes for the map.
+  # from osm-notes-ml/training/export_onnx_colab.ipynb) and keeps ml.map_notes for the map.
   # Models: ./models/classifier/<run>/{category,theme}/. Only for new notes
   # (~1,500/day); to reclassify all open notes with a new model use Colab +
   # scripts/infer_load.sh, then change CLASSIFIER_MODEL.

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Load model predictions into ml.note_predictions (run on the server).
 # Usage: scripts/infer_load.sh output/predictions_ft_20261109_all.csv.gz
-# The file comes from notebooks/infer_colab.ipynb. Rows for the same note are replaced.
+# The file comes from osm-notes-ml/training/infer_colab.ipynb. Rows for the same note are replaced.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 FILE="${1:?Usage: scripts/infer_load.sh predictions.csv.gz}"

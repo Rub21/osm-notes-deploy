@@ -4,7 +4,7 @@
 #        STATUS=open,close scripts/infer_export.sh   all notes
 # Output: output/infer_input.csv.gz. Copy it to Google Drive:
 #   My Drive/osm-notes-training/data/infer_input.csv.gz
-# Then run notebooks/infer_colab.ipynb.
+# Then run osm-notes-ml/training/infer_colab.ipynb.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p output
